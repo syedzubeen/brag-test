@@ -1,0 +1,287 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #07090b;
+      font-family: "Oswald", sans-serif;
+      overflow: hidden;
+    }
+
+    /* The dial module sits at identical geometry in the card that follows, so
+       it holds still across the cut while only the copy changes. */
+    #s1-dial {
+      position: absolute;
+      left: 120px;
+      top: 380px;
+      width: 660px;
+      height: 450px;
+      border: 3px solid #39414a;
+      border-radius: 18px;
+      background: #0b0e11;
+      padding: 20px 26px 18px;
+    }
+    #s1-topline {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    #s1-brand {
+      font-weight: 600;
+      font-size: 29px;
+      letter-spacing: 0.2em;
+      color: #c3cbd2;
+    }
+    #s1-wr {
+      font-weight: 600;
+      font-size: 22px;
+      letter-spacing: 0.12em;
+      color: #8d959d;
+    }
+    #s1-strip {
+      margin-top: 10px;
+      border: 2px solid #4a535c;
+      border-radius: 5px;
+      padding: 3px 0 5px;
+      text-align: center;
+      font-weight: 400;
+      font-size: 21px;
+      letter-spacing: 0.26em;
+      color: #b9c2c9;
+    }
+    #s1-illum {
+      margin-top: 10px;
+      text-align: center;
+      font-weight: 400;
+      font-size: 19px;
+      letter-spacing: 0.34em;
+      color: #8e979e;
+    }
+    #s1-water {
+      margin-top: 6px;
+      text-align: center;
+      font-weight: 600;
+      font-size: 30px;
+      letter-spacing: 0.22em;
+      color: #d5dbe0;
+    }
+
+    #s1-lcd {
+      position: relative;
+      margin-top: 12px;
+      border-radius: 8px;
+      padding: 10px 18px 12px;
+      overflow: hidden;
+    }
+    #s1-lcdbg {
+      position: absolute;
+      inset: 0;
+      background: #0a0d0c;
+      border-radius: 8px;
+    }
+    #s1-glow {
+      position: absolute;
+      inset: 0;
+      border-radius: 8px;
+      background: radial-gradient(
+        120% 150% at 50% 55%,
+        rgba(124, 196, 255, 0.5) 0%,
+        rgba(46, 155, 255, 0.34) 45%,
+        rgba(14, 60, 104, 0.1) 100%
+      );
+      opacity: 0;
+    }
+    #s1-halo {
+      position: absolute;
+      inset: -36px;
+      border-radius: 26px;
+      background: radial-gradient(
+        70% 90% at 50% 50%,
+        rgba(124, 196, 255, 0.55) 0%,
+        rgba(46, 155, 255, 0) 70%
+      );
+      opacity: 0;
+    }
+    #s1-readout {
+      position: relative;
+      font-family: "IBM Plex Mono", monospace;
+    }
+    #s1-indicators {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 500;
+      font-size: 23px;
+      letter-spacing: 0.1em;
+      color: #a8b4ae;
+    }
+    #s1-main {
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+      margin-top: 2px;
+    }
+    #s1-digits {
+      font-weight: 500;
+      font-size: 130px;
+      line-height: 1.05;
+      letter-spacing: -0.015em;
+      color: #c9d3cd;
+    }
+    #s1-secs {
+      font-weight: 500;
+      font-size: 70px;
+      line-height: 1;
+      margin-left: 16px;
+      letter-spacing: -0.01em;
+      color: #c9d3cd;
+    }
+
+    #s1-sub {
+      position: absolute;
+      left: 120px;
+      top: 900px;
+      width: 660px;
+      text-align: center;
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 400;
+      font-size: 28px;
+      letter-spacing: 0.3em;
+      color: #7e8a94;
+      opacity: 0;
+    }
+
+    #s1-flood {
+      position: absolute;
+      inset: 0;
+      background: #ffffff;
+      opacity: 0;
+      z-index: 50;
+    }
+  </style>
+
+  <div id="root" data-composition-id="backlight"
+    data-composition-variables='[{"id": "brand", "type": "string", "label": "Dial brand", "default": "CASIO"}, {"id": "wr", "type": "string", "label": "Dial WR mark", "default": "WR"}, {"id": "strip", "type": "string", "label": "Dial strip", "default": "ALARM CHRONOGRAPH"}, {"id": "time", "type": "string", "label": "Dial time", "default": "10:58"}, {"id": "secs", "type": "string", "label": "Dial seconds", "default": "50"}, {"id": "illum", "type": "string", "label": "Dial illuminator", "default": "— ILLUMINATOR —"}, {"id": "water", "type": "string", "label": "Dial water line", "default": "WATER RESIST"}, {"id": "sub", "type": "string", "label": "Sub line", "default": "CASIO VINTAGE · D306"}]' data-width="1080" data-height="1920">
+    <div id="s1-dial">
+      <div id="s1-topline">
+        <div id="s1-brand" data-var-text="brand">CASIO</div>
+        <div id="s1-wr" data-layout-ignore data-var-text="wr">WR</div>
+      </div>
+      <div id="s1-strip" data-layout-ignore data-var-text="strip">ALARM CHRONOGRAPH</div>
+      <div id="s1-lcd">
+        <div id="s1-lcdbg"></div>
+        <div id="s1-halo"></div>
+        <div id="s1-glow"></div>
+        <div id="s1-readout">
+          <div id="s1-indicators" data-layout-ignore>
+            <span>PM</span>
+            <span>SU</span>
+            <span>30</span>
+          </div>
+          <div id="s1-main">
+            <span id="s1-digits" data-var-text="time">10:58</span>
+            <span id="s1-secs" data-var-text="secs">50</span>
+          </div>
+        </div>
+      </div>
+      <div id="s1-illum" data-layout-ignore data-var-text="illum">&#8212; ILLUMINATOR &#8212;</div>
+      <div id="s1-water" data-var-text="water">WATER RESIST</div>
+    </div>
+
+    <div id="s1-sub" data-var-text="sub">CASIO VINTAGE &#183; D306</div>
+
+    <div id="s1-flood" data-layout-allow-occlusion data-layout-ignore></div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      // The unlit dial is on screen from frame 0 — it is the film's thumbnail
+      // and its hook. The first thing that moves is the backlight.
+
+      // 1.0s — the EL backlight switches on, inside the track's own intro.
+      // The panel lights blue and the readout brightens; contrast only rises.
+      tl.fromTo("#s1-glow", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "expo.out" }, 1.0);
+      tl.fromTo(
+        "#s1-lcdbg",
+        { backgroundColor: "#0A0D0C" },
+        { backgroundColor: "#0F2E4A", duration: 0.5, ease: "expo.out" },
+        1.0,
+      );
+      tl.fromTo(
+        "#s1-digits",
+        { color: "#C9D3CD" },
+        { color: "#DCEEFF", duration: 0.5, ease: "expo.out" },
+        1.0,
+      );
+      tl.fromTo(
+        "#s1-secs",
+        { color: "#C9D3CD" },
+        { color: "#DCEEFF", duration: 0.5, ease: "expo.out" },
+        1.0,
+      );
+      tl.fromTo(
+        "#s1-indicators",
+        { color: "#A8B4AE" },
+        { color: "#D2E6F5", duration: 0.5, ease: "expo.out" },
+        1.0,
+      );
+
+      // audio-reactive: the halo around the lit panel breathes with the music's
+      // bass energy, sampled at build time from the extracted per-frame data
+      // (assets/data/audio-data.json, 30fps, 8 bands) — no playback callbacks.
+      // [time, bass, rms] every 2 frames across this scene.
+      const AUDIO = [
+        [0.0,0.34,0.479],[0.067,0.58,0.433],[0.133,0.542,0.406],[0.2,0.518,0.382],
+        [0.267,0.499,0.481],[0.333,0.45,0.45],[0.4,0.462,0.355],[0.467,0.451,0.349],
+        [0.533,0.438,0.345],[0.6,0.45,0.331],[0.667,0.424,0.484],[0.733,0.427,0.492],
+        [0.8,0.438,0.454],[0.867,0.476,0.395],[0.933,0.448,0.304],[1.0,0.429,0.53],
+        [1.067,0.361,0.433],[1.133,0.375,0.313],[1.2,0.415,0.288],[1.267,0.431,0.368],
+        [1.333,0.42,0.32],[1.4,0.403,0.435],[1.467,0.387,0.414],[1.533,0.369,0.294],
+        [1.6,0.398,0.283],[1.667,0.379,0.344],[1.733,0.397,0.468],[1.8,0.348,0.438],
+        [1.867,0.368,0.378],[1.933,0.383,0.276],[2.0,0.215,0.559],[2.067,0.379,0.45],
+        [2.133,0.343,0.412],[2.2,0.365,0.393],[2.267,0.334,0.622],[2.333,0.315,0.468],
+        [2.4,0.314,0.337],[2.467,0.311,0.282],[2.533,0.281,0.278],[2.6,0.295,0.288],
+        [2.667,0.266,0.478],[2.733,0.256,0.498],[2.8,0.257,0.368],[2.867,0.269,0.383],
+        [2.933,0.251,0.338],[3.0,0.244,0.528],[3.067,0.23,0.43],[3.133,0.24,0.362],
+        [3.2,0.265,0.245],[3.267,0.273,0.368],[3.333,0.247,0.31],[3.4,0.215,0.382],
+        [3.467,0.208,0.402],[3.533,0.201,0.313],[3.6,0.228,0.21],[3.667,0.228,0.288],
+        [3.733,0.239,0.449],[3.8,0.208,0.454],[3.867,0.216,0.426],[3.933,0.222,0.233],
+        [4.0,0.379,0.54],
+      ];
+      const haloAt = function (row) {
+        if (row[0] < 1.0) return 0; // dark until the backlight is on
+        const v = row[1] * 0.38 + row[2] * 0.05;
+        return Math.round(Math.min(0.22, v) * 1000) / 1000;
+      };
+      for (let i = 1; i < AUDIO.length; i++) {
+        const t0 = AUDIO[i - 1][0];
+        tl.fromTo(
+          "#s1-halo",
+          { opacity: haloAt(AUDIO[i - 1]) },
+          { opacity: haloAt(AUDIO[i]), duration: AUDIO[i][0] - t0, ease: "none" },
+          t0,
+        );
+      }
+
+      // 2.0s
+      tl.fromTo(
+        "#s1-sub",
+        { opacity: 0, filter: "blur(8px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.26, ease: "power4.out" },
+        2.0,
+      );
+
+      // 3.019s — the track's first beat. The backlight flares to the page.
+      // beat-locked: 3.019s
+      tl.fromTo(
+        "#s1-flood",
+        { opacity: 0 },
+        { opacity: 1, duration: 0.5, ease: "power2.in" },
+        3.019,
+      );
+
+      window.__timelines["backlight"] = tl;
+    })();
+  </script>
+</template>

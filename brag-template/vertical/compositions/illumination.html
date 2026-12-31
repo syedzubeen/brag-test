@@ -1,0 +1,291 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #ffffff;
+      font-family: "Oswald", sans-serif;
+      overflow: hidden;
+    }
+
+    /* The dial module sits at identical geometry in the card that follows, so
+       it holds still across the cut while only the copy changes. */
+    #s3-dial {
+      position: absolute;
+      left: 120px;
+      top: 300px;
+      width: 660px;
+      height: 450px;
+      border: 3px solid #39414a;
+      border-radius: 18px;
+      background: #0b0e11;
+      padding: 20px 26px 18px;
+    }
+    #s3-topline {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    #s3-brand {
+      font-weight: 600;
+      font-size: 29px;
+      letter-spacing: 0.2em;
+      color: #c3cbd2;
+    }
+    #s3-wr {
+      font-weight: 600;
+      font-size: 22px;
+      letter-spacing: 0.12em;
+      color: #8d959d;
+    }
+    #s3-strip {
+      margin-top: 10px;
+      border: 2px solid #4a535c;
+      border-radius: 5px;
+      padding: 3px 0 5px;
+      text-align: center;
+      font-weight: 400;
+      font-size: 21px;
+      letter-spacing: 0.26em;
+      color: #b9c2c9;
+    }
+    #s3-illum {
+      margin-top: 10px;
+      text-align: center;
+      font-weight: 400;
+      font-size: 19px;
+      letter-spacing: 0.34em;
+      color: #8e979e;
+    }
+    #s3-water {
+      margin-top: 6px;
+      text-align: center;
+      font-weight: 600;
+      font-size: 30px;
+      letter-spacing: 0.22em;
+      color: #d5dbe0;
+    }
+
+    #s3-lcd {
+      position: relative;
+      margin-top: 12px;
+      border-radius: 8px;
+      padding: 10px 18px 12px;
+      overflow: hidden;
+    }
+    #s3-lcdbg {
+      position: absolute;
+      inset: 0;
+      background: #0a0d0c;
+      border-radius: 8px;
+    }
+    #s3-glow {
+      position: absolute;
+      inset: 0;
+      border-radius: 8px;
+      background: radial-gradient(
+        120% 150% at 50% 55%,
+        rgba(124, 196, 255, 0.5) 0%,
+        rgba(46, 155, 255, 0.34) 45%,
+        rgba(14, 60, 104, 0.1) 100%
+      );
+      opacity: 0;
+    }
+    #s3-readout {
+      position: relative;
+      font-family: "IBM Plex Mono", monospace;
+    }
+    #s3-indicators {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 500;
+      font-size: 23px;
+      letter-spacing: 0.1em;
+      color: #a8b4ae;
+    }
+    #s3-main {
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+    }
+    #s3-digits {
+      font-weight: 500;
+      font-size: 130px;
+      line-height: 1.05;
+      letter-spacing: -0.015em;
+      color: #c9d3cd;
+    }
+    #s3-secs {
+      font-weight: 500;
+      font-size: 70px;
+      line-height: 1;
+      margin-left: 16px;
+      letter-spacing: -0.01em;
+      color: #c9d3cd;
+    }
+
+    #s3-eyebrow {
+      position: absolute;
+      left: 120px;
+      top: 810px;
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 500;
+      font-size: 30px;
+      letter-spacing: 0.3em;
+      color: #6b7480;
+      opacity: 0;
+    }
+    #s3-title {
+      position: absolute;
+      left: 120px;
+      top: 866px;
+      width: 660px;
+      font-weight: 600;
+      font-size: 88px;
+      line-height: 1.02;
+      color: #0e1116;
+      opacity: 0;
+    }
+    #s3-accent {
+      position: absolute;
+      left: 120px;
+      top: 1086px;
+      width: 160px;
+      height: 6px;
+      background: #0b5fd0;
+    }
+    #s3-body {
+      position: absolute;
+      left: 120px;
+      top: 1130px;
+      width: 660px;
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 400;
+      font-size: 32px;
+      line-height: 1.45;
+      color: #2a3038;
+      opacity: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="illumination"
+    data-composition-variables='[{"id": "brand", "type": "string", "label": "Dial brand", "default": "CASIO"}, {"id": "wr", "type": "string", "label": "Dial WR mark", "default": "WR"}, {"id": "strip", "type": "string", "label": "Dial strip", "default": "ALARM CHRONOGRAPH"}, {"id": "time", "type": "string", "label": "Dial time", "default": "10:58"}, {"id": "secs", "type": "string", "label": "Dial seconds", "default": "50"}, {"id": "illum", "type": "string", "label": "Dial illuminator", "default": "— ILLUMINATOR —"}, {"id": "water", "type": "string", "label": "Dial water line", "default": "WATER RESIST"}, {"id": "eyebrow", "type": "string", "label": "Eyebrow", "default": "ILLUMINATION"}, {"id": "title", "type": "string", "label": "Card title", "default": "BLUE EL BACKLIGHT"}, {"id": "body", "type": "string", "label": "Card body", "default": "Lights the entire LCD for viewing in darkness."}]' data-width="1080" data-height="1920">
+    <div id="s3-dial">
+      <div id="s3-topline">
+        <div id="s3-brand" data-var-text="brand">CASIO</div>
+        <div id="s3-wr" data-layout-ignore data-var-text="wr">WR</div>
+      </div>
+      <div id="s3-strip" data-layout-ignore data-var-text="strip">ALARM CHRONOGRAPH</div>
+      <div id="s3-lcd">
+        <div id="s3-lcdbg"></div>
+        <div id="s3-glow"></div>
+        <div id="s3-readout">
+          <div id="s3-indicators" data-layout-ignore>
+            <span>PM</span>
+            <span>SU</span>
+            <span>30</span>
+          </div>
+          <div id="s3-main">
+            <span id="s3-digits" data-var-text="time">10:58</span>
+            <span id="s3-secs" data-var-text="secs">50</span>
+          </div>
+        </div>
+      </div>
+      <div id="s3-illum" data-layout-ignore data-var-text="illum">&#8212; ILLUMINATOR &#8212;</div>
+      <div id="s3-water" data-var-text="water">WATER RESIST</div>
+    </div>
+
+    <div id="s3-eyebrow" data-var-text="eyebrow">ILLUMINATION</div>
+    <div id="s3-title" data-var-text="title">BLUE EL BACKLIGHT</div>
+    <div id="s3-accent"></div>
+    <div id="s3-body" data-var-text="body">Lights the entire LCD for viewing in darkness.</div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo(
+        "#s3-dial",
+        { opacity: 0, x: 40 },
+        { opacity: 1, x: 0, duration: 0.45, ease: "expo.out" },
+        0,
+      );
+      tl.fromTo(
+        "#s3-eyebrow",
+        { opacity: 0, filter: "blur(6px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.26, ease: "power4.out" },
+        0,
+      );
+      // 8.522s absolute (beat)
+      tl.fromTo(
+        "#s3-title",
+        { opacity: 0, filter: "blur(12px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "power4.out" },
+        0.499,
+      );
+      tl.fromTo(
+        "#s3-accent",
+        { scaleX: 0, transformOrigin: "left center" },
+        { scaleX: 1, duration: 0.45, ease: "power3.out" },
+        0.72,
+      );
+      // 9.021s absolute (beat) — say it, then show it
+      tl.fromTo(
+        "#s3-body",
+        { opacity: 0, filter: "blur(8px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "power4.out" },
+        0.998,
+      );
+
+      // 9.520s absolute (beat) — the payoff: the backlight comes on
+      tl.fromTo("#s3-glow", { opacity: 0 }, { opacity: 1, duration: 0.42, ease: "expo.out" }, 1.497);
+      tl.fromTo(
+        "#s3-lcdbg",
+        { backgroundColor: "#0A0D0C" },
+        { backgroundColor: "#0F2E4A", duration: 0.42, ease: "expo.out" },
+        1.497,
+      );
+      tl.fromTo(
+        "#s3-digits",
+        { color: "#C9D3CD" },
+        { color: "#DCEEFF", duration: 0.42, ease: "expo.out" },
+        1.497,
+      );
+      tl.fromTo(
+        "#s3-secs",
+        { color: "#C9D3CD" },
+        { color: "#DCEEFF", duration: 0.42, ease: "expo.out" },
+        1.497,
+      );
+      tl.fromTo(
+        "#s3-indicators",
+        { color: "#A8B4AE" },
+        { color: "#D2E6F5", duration: 0.42, ease: "expo.out" },
+        1.497,
+      );
+
+      // the copy leaves; the lit dial stays put into the next card
+      tl.fromTo(
+        "#s3-eyebrow",
+        { opacity: 1 },
+        { opacity: 0, duration: 0.14, ease: "power2.in", immediateRender: false },
+        3.78,
+      );
+      tl.fromTo(
+        "#s3-title",
+        { opacity: 1 },
+        { opacity: 0, duration: 0.14, ease: "power2.in", immediateRender: false },
+        3.78,
+      );
+      tl.fromTo(
+        "#s3-body",
+        { opacity: 1 },
+        { opacity: 0, duration: 0.14, ease: "power2.in", immediateRender: false },
+        3.78,
+      );
+
+      window.__timelines["illumination"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,279 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #ffffff;
+      font-family: "Oswald", sans-serif;
+      overflow: hidden;
+    }
+
+    /* The dial module sits at identical geometry in the card that follows, so
+       it holds still across the cut while only the copy changes. */
+    #s4-dial {
+      position: absolute;
+      left: 120px;
+      top: 300px;
+      width: 660px;
+      height: 450px;
+      border: 3px solid #39414a;
+      border-radius: 18px;
+      background: #0b0e11;
+      padding: 20px 26px 18px;
+    }
+    #s4-topline {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    #s4-brand {
+      font-weight: 600;
+      font-size: 29px;
+      letter-spacing: 0.2em;
+      color: #c3cbd2;
+    }
+    #s4-wr {
+      font-weight: 600;
+      font-size: 22px;
+      letter-spacing: 0.12em;
+      color: #8d959d;
+    }
+    #s4-strip {
+      margin-top: 10px;
+      border: 2px solid #4a535c;
+      border-radius: 5px;
+      padding: 3px 0 5px;
+      text-align: center;
+      font-weight: 400;
+      font-size: 21px;
+      letter-spacing: 0.26em;
+      color: #b9c2c9;
+    }
+    #s4-illum {
+      margin-top: 10px;
+      text-align: center;
+      font-weight: 400;
+      font-size: 19px;
+      letter-spacing: 0.34em;
+      color: #8e979e;
+    }
+    #s4-water {
+      margin-top: 6px;
+      text-align: center;
+      font-weight: 600;
+      font-size: 30px;
+      letter-spacing: 0.22em;
+      color: #d5dbe0;
+    }
+
+    #s4-lcd {
+      position: relative;
+      margin-top: 12px;
+      border-radius: 8px;
+      padding: 10px 18px 12px;
+      overflow: hidden;
+      background: #0f2e4a;
+    }
+    #s4-glow {
+      position: absolute;
+      inset: 0;
+      border-radius: 8px;
+      background: radial-gradient(
+        120% 150% at 50% 55%,
+        rgba(124, 196, 255, 0.5) 0%,
+        rgba(46, 155, 255, 0.34) 45%,
+        rgba(14, 60, 104, 0.1) 100%
+      );
+    }
+    #s4-readout {
+      position: relative;
+      font-family: "IBM Plex Mono", monospace;
+    }
+    /* blank: this is the stopwatch running, not the timekeeping mode, so none
+       of the real dial's PM / SU / date flags apply */
+    #s4-indicators {
+      height: 32px;
+    }
+    #s4-main {
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+    }
+    #s4-digits {
+      font-weight: 500;
+      font-size: 130px;
+      line-height: 1.05;
+      letter-spacing: -0.015em;
+      color: #dceeff;
+    }
+    #s4-hund {
+      font-weight: 500;
+      font-size: 70px;
+      line-height: 1;
+      margin-left: 16px;
+      letter-spacing: -0.01em;
+      color: #dceeff;
+    }
+
+    #s4-eyebrow {
+      position: absolute;
+      left: 120px;
+      top: 810px;
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 500;
+      font-size: 30px;
+      letter-spacing: 0.3em;
+      color: #6b7480;
+      opacity: 0;
+    }
+    #s4-title {
+      position: absolute;
+      left: 120px;
+      top: 866px;
+      width: 660px;
+      font-weight: 600;
+      font-size: 88px;
+      line-height: 1.02;
+      color: #0e1116;
+      opacity: 0;
+    }
+    #s4-accent {
+      position: absolute;
+      left: 120px;
+      top: 1086px;
+      width: 160px;
+      height: 6px;
+      background: #0b5fd0;
+    }
+    #s4-body {
+      position: absolute;
+      left: 120px;
+      top: 1130px;
+      width: 660px;
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 400;
+      font-size: 32px;
+      line-height: 1.45;
+      color: #2a3038;
+      opacity: 0;
+    }
+    #s4-body2 {
+      position: absolute;
+      left: 120px;
+      top: 1190px;
+      width: 660px;
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 400;
+      font-size: 32px;
+      line-height: 1.45;
+      color: #2a3038;
+      opacity: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="stopwatch"
+    data-composition-variables='[{"id": "brand", "type": "string", "label": "Dial brand", "default": "CASIO"}, {"id": "wr", "type": "string", "label": "Dial WR mark", "default": "WR"}, {"id": "strip", "type": "string", "label": "Dial strip", "default": "ALARM CHRONOGRAPH"}, {"id": "illum", "type": "string", "label": "Dial illuminator", "default": "— ILLUMINATOR —"}, {"id": "water", "type": "string", "label": "Dial water line", "default": "WATER RESIST"}, {"id": "eyebrow", "type": "string", "label": "Eyebrow", "default": "TIMING"}, {"id": "title", "type": "string", "label": "Card title", "default": "STOPWATCH"}, {"id": "body", "type": "string", "label": "Card body", "default": "To 1/100 of a second."}, {"id": "body2", "type": "string", "label": "Card body line 2", "default": "Elapsed, split, 1st/2nd place."}]' data-width="1080" data-height="1920">
+    <div id="s4-dial">
+      <div id="s4-topline">
+        <div id="s4-brand" data-var-text="brand">CASIO</div>
+        <div id="s4-wr" data-layout-ignore data-var-text="wr">WR</div>
+      </div>
+      <div id="s4-strip" data-layout-ignore data-var-text="strip">ALARM CHRONOGRAPH</div>
+      <div id="s4-lcd">
+        <div id="s4-glow"></div>
+        <div id="s4-readout">
+          <div id="s4-indicators"></div>
+          <div id="s4-main">
+            <span id="s4-digits">00:00</span>
+            <span id="s4-hund">00</span>
+          </div>
+        </div>
+      </div>
+      <div id="s4-illum" data-layout-ignore data-var-text="illum">&#8212; ILLUMINATOR &#8212;</div>
+      <div id="s4-water" data-var-text="water">WATER RESIST</div>
+    </div>
+
+    <div id="s4-eyebrow" data-var-text="eyebrow">TIMING</div>
+    <div id="s4-title" data-var-text="title">STOPWATCH</div>
+    <div id="s4-accent"></div>
+    <div id="s4-body" data-var-text="body">To 1/100 of a second.</div>
+    <div id="s4-body2" data-var-text="body2">Elapsed, split, 1st/2nd place.</div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      // the stopwatch runs for exactly as long as the card is on screen —
+      // a pure function of timeline time, so every seek lands on the same digits
+      const clock = { t: 0 };
+      const pad = function (n) {
+        return n < 10 ? "0" + n : "" + n;
+      };
+      tl.fromTo(
+        clock,
+        { t: 0 },
+        {
+          t: 3.95,
+          duration: 3.95,
+          ease: "none",
+          onUpdate: function () {
+            const total = clock.t;
+            const mins = Math.floor(total / 60);
+            const secs = Math.floor(total % 60);
+            const hund = Math.floor((total * 100) % 100);
+            const d = document.getElementById("s4-digits");
+            const h = document.getElementById("s4-hund");
+            if (d) d.textContent = pad(mins) + ":" + pad(secs);
+            if (h) h.textContent = pad(hund);
+          },
+        },
+        0,
+      );
+
+      tl.fromTo(
+        "#s4-eyebrow",
+        { opacity: 0, filter: "blur(6px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.26, ease: "power4.out" },
+        0,
+      );
+      // 12.516s absolute (beat)
+      tl.fromTo(
+        "#s4-title",
+        { opacity: 0, filter: "blur(12px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "power4.out" },
+        0.5,
+      );
+      tl.fromTo(
+        "#s4-accent",
+        { scaleX: 0, transformOrigin: "left center" },
+        { scaleX: 1, duration: 0.45, ease: "power3.out" },
+        0.72,
+      );
+      // 13.015s absolute (beat)
+      tl.fromTo(
+        "#s4-body",
+        { opacity: 0, filter: "blur(8px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "power4.out" },
+        0.999,
+      );
+      // 14.025s absolute (beat)
+      tl.fromTo(
+        "#s4-body2",
+        { opacity: 0, filter: "blur(8px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "power4.out" },
+        2.009,
+      );
+
+      // the whole card slides out left; the next one slides in from the right
+      tl.fromTo(
+        "#root",
+        { opacity: 1, x: 0 },
+        { opacity: 0, x: -90, duration: 0.22, ease: "power2.in" },
+        3.78,
+      );
+
+      window.__timelines["stopwatch"] = tl;
+    })();
+  </script>
+</template>

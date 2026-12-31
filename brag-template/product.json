@@ -1,0 +1,68 @@
+{
+  "_readme": "Every product-specific word in both cuts. Edit this file, then run: node apply-product.mjs",
+  "photos": {
+    "hero": "assets/img/pr1.png",
+    "wrist": "assets/img/pr3.png",
+    "profile": "assets/img/pr2.png",
+    "back": "assets/img/pr5.png"
+  },
+  "dial": {
+    "brand": "CASIO",
+    "wr": "WR",
+    "strip": "ALARM CHRONOGRAPH",
+    "time": "10:58",
+    "secs": "50",
+    "illum": "— ILLUMINATOR —",
+    "water": "WATER RESIST"
+  },
+  "opening": {
+    "sub": "CASIO VINTAGE · D306"
+  },
+  "reveal": {
+    "eyebrow": "CASIO VINTAGE",
+    "name": "A168XES-1BDF",
+    "line": "The A168 family, since the late 1980s."
+  },
+  "illumination": {
+    "eyebrow": "ILLUMINATION",
+    "title": "BLUE EL BACKLIGHT",
+    "body": "Lights the entire LCD for viewing in darkness."
+  },
+  "stopwatch": {
+    "eyebrow": "TIMING",
+    "title": "STOPWATCH",
+    "body": "To 1/100 of a second, up to 59:59.99.",
+    "body2": "Elapsed, split, first and second place."
+  },
+  "functions": {
+    "eyebrow": "FUNCTIONS",
+    "title": "DIGITAL CLOCK",
+    "sub": "Time, weekday and date.",
+    "row1": "DAILY ALARM",
+    "row2": "HOURLY SIGNAL",
+    "row3": "12 / 24-HOUR FORMAT"
+  },
+  "build": {
+    "eyebrow": "BUILD",
+    "title": "25 GRAMS",
+    "body": "Resin case, chrome plated. Translucent resin strap.",
+    "dims": "39.4 × 36.3 × 9.7 mm"
+  },
+  "endurance": {
+    "eyebrow": "ENDURANCE",
+    "title": "APPROXIMATELY 7 YEARS",
+    "sub": "on one CR2016 cell.",
+    "key1": "ACCURACY",
+    "val1": "±30 s / month",
+    "key2": "WARRANTY",
+    "val2": "Two years",
+    "key3": "WATER",
+    "val3": "Rain and handwashing"
+  },
+  "lockup": {
+    "title": "A168XES-1BDF",
+    "model": "CASIO VINTAGE · D306",
+    "award": "Good Design Long Life Design Award, 2011.",
+    "summary": "Quartz · 25 g · EL backlight · stopwatch"
+  }
+}

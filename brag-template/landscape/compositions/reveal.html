@@ -1,0 +1,122 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #ffffff;
+      font-family: "Oswald", sans-serif;
+      overflow: hidden;
+    }
+    /* the repository's own product photograph, at native scale on the white it
+       was cut out on */
+    #s2-photo {
+      position: absolute;
+      left: 250px;
+      top: 170px;
+      height: 760px;
+      width: auto;
+      opacity: 0;
+    }
+    #s2-eyebrow {
+      position: absolute;
+      left: 900px;
+      top: 356px;
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 500;
+      font-size: 32px;
+      letter-spacing: 0.34em;
+      color: #6b7480;
+      opacity: 0;
+    }
+    #s2-name {
+      position: absolute;
+      left: 900px;
+      top: 420px;
+      width: 860px;
+      font-weight: 600;
+      font-size: 118px;
+      line-height: 1;
+      letter-spacing: 0.01em;
+      color: #0e1116;
+      opacity: 0;
+    }
+    #s2-accent {
+      position: absolute;
+      left: 900px;
+      top: 580px;
+      width: 180px;
+      height: 6px;
+      background: #0b5fd0;
+    }
+    #s2-line {
+      position: absolute;
+      left: 900px;
+      top: 632px;
+      width: 860px;
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 400;
+      font-size: 38px;
+      line-height: 1.45;
+      color: #2a3038;
+      opacity: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="reveal"
+    data-composition-variables='[{"id": "eyebrow", "type": "string", "label": "Eyebrow", "default": "CASIO VINTAGE"}, {"id": "name", "type": "string", "label": "Product name", "default": "A168XES-1BDF"}, {"id": "line", "type": "string", "label": "Heritage line", "default": "The A168 family, since the late 1980s."}, {"id": "photo", "type": "image", "label": "Hero photo", "default": "assets/img/pr1.png"}]' data-width="1920" data-height="1080">
+    <img data-var-src="photo" id="s2-photo" src="assets/img/pr1.png" alt="Casio Vintage A168XES-1BDF, front view" />
+    <div id="s2-eyebrow" data-var-text="eyebrow">CASIO VINTAGE</div>
+    <div id="s2-name" data-var-text="name">A168XES-1BDF</div>
+    <div id="s2-accent"></div>
+    <div id="s2-line" data-var-text="line">The A168 family, since the late 1980s.</div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo(
+        "#s2-photo",
+        { opacity: 0, scale: 1.04, transformOrigin: "50% 50%" },
+        { opacity: 1, scale: 1, duration: 0.6, ease: "expo.out" },
+        0,
+      );
+      tl.fromTo(
+        "#s2-eyebrow",
+        { opacity: 0, filter: "blur(6px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.26, ease: "power4.out" },
+        0,
+      );
+      // 4.528s absolute (beat)
+      tl.fromTo(
+        "#s2-name",
+        { opacity: 0, filter: "blur(14px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "power4.out" },
+        0.511,
+      );
+      tl.fromTo(
+        "#s2-accent",
+        { scaleX: 0, transformOrigin: "left center" },
+        { scaleX: 1, duration: 0.45, ease: "power3.out" },
+        0.75,
+      );
+      // 5.526s absolute (beat)
+      tl.fromTo(
+        "#s2-line",
+        { opacity: 0, filter: "blur(8px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "power4.out" },
+        1.509,
+      );
+
+      // blur swap out: the content leaves, the white ground never cuts
+      tl.fromTo(
+        "#root",
+        { opacity: 1, filter: "blur(0px)" },
+        { opacity: 0, filter: "blur(9px)", duration: 0.18, ease: "power2.in" },
+        3.81,
+      );
+
+      window.__timelines["reveal"] = tl;
+    })();
+  </script>
+</template>

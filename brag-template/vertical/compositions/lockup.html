@@ -1,0 +1,134 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #ffffff;
+      font-family: "Oswald", sans-serif;
+      overflow: hidden;
+    }
+
+    #s8-photo {
+      position: absolute;
+      left: 362px;
+      top: 300px;
+      height: 470px;
+      width: auto;
+      opacity: 0;
+    }
+    #s8-accent {
+      position: absolute;
+      left: 120px;
+      top: 830px;
+      width: 160px;
+      height: 6px;
+      background: #0b5fd0;
+    }
+    #s8-title {
+      position: absolute;
+      left: 120px;
+      top: 872px;
+      width: 660px;
+      font-weight: 600;
+      font-size: 96px;
+      line-height: 1;
+      letter-spacing: 0.01em;
+      color: #0e1116;
+      opacity: 0;
+    }
+    #s8-model {
+      position: absolute;
+      left: 120px;
+      top: 1000px;
+      width: 660px;
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 400;
+      font-size: 30px;
+      letter-spacing: 0.2em;
+      color: #6b7480;
+      opacity: 0;
+    }
+    #s8-award {
+      position: absolute;
+      left: 120px;
+      top: 1075px;
+      width: 660px;
+      font-weight: 400;
+      font-size: 40px;
+      line-height: 1.25;
+      color: #2a3038;
+      opacity: 0;
+    }
+    #s8-summary {
+      position: absolute;
+      left: 120px;
+      top: 1200px;
+      width: 660px;
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 400;
+      font-size: 28px;
+      letter-spacing: 0.04em;
+      color: #6b7480;
+      opacity: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="lockup"
+    data-composition-variables='[{"id": "title", "type": "string", "label": "Product name", "default": "A168XES-1BDF"}, {"id": "model", "type": "string", "label": "Model line", "default": "CASIO VINTAGE · D306"}, {"id": "award", "type": "string", "label": "Award line", "default": "Good Design Long Life Design Award, 2011."}, {"id": "summary", "type": "string", "label": "Summary line", "default": "Quartz · 25 g · EL backlight"}, {"id": "photo", "type": "image", "label": "Photo", "default": "assets/img/pr1.png"}]' data-width="1080" data-height="1920">
+    <img data-var-src="photo" id="s8-photo" src="assets/img/pr1.png" alt="Casio Vintage A168XES-1BDF, front view" />
+    <div id="s8-accent"></div>
+    <div id="s8-title" data-var-text="title">A168XES-1BDF</div>
+    <div id="s8-model" data-var-text="model">CASIO VINTAGE &#183; D306</div>
+    <div id="s8-award" data-var-text="award">Good Design Long Life Design Award, 2011.</div>
+    <div id="s8-summary" data-var-text="summary">Quartz &#183; 25 g &#183; EL backlight</div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo(
+        "#s8-photo",
+        { opacity: 0, scale: 1.03, transformOrigin: "50% 50%" },
+        { opacity: 1, scale: 1, duration: 0.7, ease: "expo.out" },
+        0,
+      );
+      tl.fromTo(
+        "#s8-accent",
+        { scaleX: 0, transformOrigin: "left center" },
+        { scaleX: 1, duration: 0.5, ease: "power3.out" },
+        0,
+      );
+      // beat-locked: 28.015s — a strong cue, and the cut is the reveal
+      tl.fromTo(
+        "#s8-title",
+        { opacity: 0, filter: "blur(14px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "power4.out" },
+        0,
+      );
+      // 28.514s absolute (beat)
+      tl.fromTo(
+        "#s8-model",
+        { opacity: 0, filter: "blur(8px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.26, ease: "power4.out" },
+        0.499,
+      );
+      // beat-locked: 29.013s — strong cue
+      tl.fromTo(
+        "#s8-award",
+        { opacity: 0, filter: "blur(8px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.26, ease: "power4.out" },
+        0.998,
+      );
+      // 30.023s absolute (beat) — the last line, held still to the final frame
+      tl.fromTo(
+        "#s8-summary",
+        { opacity: 0 },
+        { opacity: 1, duration: 0.35, ease: "power2.out" },
+        2.008,
+      );
+
+      window.__timelines["lockup"] = tl;
+    })();
+  </script>
+</template>

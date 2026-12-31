@@ -1,0 +1,285 @@
+<!doctype html>
+<html
+  lang="en"
+  data-composition-variables='[
+    {"id":"color-paper","type":"color","label":"Paper","default":"#FFFFFF"},
+    {"id":"color-ground","type":"color","label":"Dark ground","default":"#07090B"},
+    {"id":"color-ink","type":"color","label":"Ink","default":"#0E1116"},
+    {"id":"color-ink-soft","type":"color","label":"Ink soft","default":"#2A3038"},
+    {"id":"color-label","type":"color","label":"Label grey","default":"#6B7480"},
+    {"id":"color-rule","type":"color","label":"Rule","default":"#DFE3E8"},
+    {"id":"color-accent","type":"color","label":"EL blue (paper)","default":"#0B5FD0"},
+    {"id":"color-el","type":"color","label":"EL blue (dark)","default":"#7CC4FF"},
+    {"id":"font-display","type":"string","label":"Display font","default":"Oswald"},
+    {"id":"font-mono","type":"string","label":"Mono font","default":"IBM Plex Mono"}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      :root {
+        --color-paper: #ffffff;
+        --color-ground: #07090b;
+        --color-ink: #0e1116;
+        --color-ink-soft: #2a3038;
+        --color-label: #6b7480;
+        --color-rule: #dfe3e8;
+        --color-accent: #0b5fd0;
+        --color-el: #7cc4ff;
+        --font-display: "Oswald", sans-serif;
+        --font-mono: "IBM Plex Mono", monospace;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--color-paper);
+      }
+      #root {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        background: var(--color-paper);
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="33"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div
+        id="backlight"
+        class="clip"
+        data-composition-id="backlight"
+        data-composition-src="compositions/backlight.html"
+        data-variable-values='{"brand":"CASIO","wr":"WR","strip":"ALARM CHRONOGRAPH","time":"10:58","secs":"50","illum":"— ILLUMINATOR —","water":"WATER RESIST","sub":"CASIO VINTAGE · D306"}'
+        data-start="0"
+        data-duration="4.017"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="reveal"
+        class="clip"
+        data-composition-id="reveal"
+        data-composition-src="compositions/reveal.html"
+        data-variable-values='{"eyebrow":"CASIO VINTAGE","name":"A168XES-1BDF","line":"The A168 family, since the late 1980s.","photo":"assets/img/pr1.png"}'
+        data-start="4.017"
+        data-duration="4.006"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="illumination"
+        class="clip"
+        data-composition-id="illumination"
+        data-composition-src="compositions/illumination.html"
+        data-variable-values='{"brand":"CASIO","wr":"WR","strip":"ALARM CHRONOGRAPH","time":"10:58","secs":"50","illum":"— ILLUMINATOR —","water":"WATER RESIST","eyebrow":"ILLUMINATION","title":"BLUE EL BACKLIGHT","body":"Lights the entire LCD for viewing in darkness."}'
+        data-start="8.023"
+        data-duration="3.993"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="stopwatch"
+        class="clip"
+        data-composition-id="stopwatch"
+        data-composition-src="compositions/stopwatch.html"
+        data-variable-values='{"brand":"CASIO","wr":"WR","strip":"ALARM CHRONOGRAPH","illum":"— ILLUMINATOR —","water":"WATER RESIST","eyebrow":"TIMING","title":"STOPWATCH","body":"To 1/100 of a second, up to 59:59.99.","body2":"Elapsed, split, first and second place."}'
+        data-start="12.016"
+        data-duration="4.006"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="functions"
+        class="clip"
+        data-composition-id="functions"
+        data-composition-src="compositions/functions.html"
+        data-variable-values='{"eyebrow":"FUNCTIONS","title":"DIGITAL CLOCK","sub":"Time, weekday and date.","row1":"DAILY ALARM","row2":"HOURLY SIGNAL","row3":"12 / 24-HOUR FORMAT","photo":"assets/img/pr3.png"}'
+        data-start="16.022"
+        data-duration="3.994"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="build"
+        class="clip"
+        data-composition-id="build"
+        data-composition-src="compositions/build.html"
+        data-variable-values='{"eyebrow":"BUILD","title":"25 GRAMS","body":"Resin case, chrome plated. Translucent resin strap.","dims":"39.4 × 36.3 × 9.7 mm","photo":"assets/img/pr2.png"}'
+        data-start="20.016"
+        data-duration="4.005"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="endurance"
+        class="clip"
+        data-composition-id="endurance"
+        data-composition-src="compositions/endurance.html"
+        data-variable-values='{"eyebrow":"ENDURANCE","title":"APPROXIMATELY 7 YEARS","sub":"on one CR2016 cell.","key1":"ACCURACY","val1":"±30 s / month","key3":"WATER","val3":"Rain and handwashing","key2":"WARRANTY","val2":"Two years","photo":"assets/img/pr5.png"}'
+        data-start="24.021"
+        data-duration="3.994"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="lockup"
+        class="clip"
+        data-composition-id="lockup"
+        data-composition-src="compositions/lockup.html"
+        data-variable-values='{"title":"A168XES-1BDF","model":"CASIO VINTAGE · D306","award":"Good Design Long Life Design Award, 2011.","summary":"Quartz · 25 g · EL backlight · stopwatch","photo":"assets/img/pr1.png"}'
+        data-start="28.015"
+        data-duration="4.985"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <!-- Music bed. The track's own intro runs to 3.019s and its first beat
+           lands there, which is where the backlight flares to the page. -->
+      <audio
+        id="bgm"
+        class="clip"
+        data-start="0"
+        data-duration="33"
+        data-track-index="10"
+        data-volume="0.4"
+        data-fade-in="0.6"
+        data-fade-out="1.6"
+        src="assets/music/happy-beats-business-moves-vol-1-by-ende-dot-app.mp3"
+      ></audio>
+
+      <!-- A light, consistent cue layer: one soft cue per feature card, rotated
+           across three takes so no two cuts sound the same, plus the backlight
+           switch, the flare into white, and one bell on the closing lockup.
+           Each sits one frame (0.033s) after its picture. Gains are low because
+           these files are peak-normalised near -1 dBFS; delivery loudness is set
+           on the rendered file. -->
+      <audio
+        id="sfx-backlight"
+        class="clip"
+        data-start="1.033"
+        data-duration="0.614"
+        data-track-index="11"
+        data-volume="0.16"
+        src="assets/sfx/interface/switch_007.ogg"
+      ></audio>
+      <audio
+        id="sfx-flare"
+        class="clip"
+        data-start="3.052"
+        data-duration="0.135"
+        data-track-index="11"
+        data-volume="0.22"
+        src="assets/sfx/impact/impactSoft_medium_002.ogg"
+      ></audio>
+      <audio
+        id="sfx-card-1"
+        class="clip"
+        data-start="8.056"
+        data-duration="0.109"
+        data-track-index="11"
+        data-volume="0.16"
+        src="assets/sfx/interface/drop_001.ogg"
+      ></audio>
+      <audio
+        id="sfx-lcd-on"
+        class="clip"
+        data-start="9.553"
+        data-duration="0.611"
+        data-track-index="11"
+        data-volume="0.13"
+        src="assets/sfx/interface/switch_005.ogg"
+      ></audio>
+      <audio
+        id="sfx-card-2"
+        class="clip"
+        data-start="12.049"
+        data-duration="0.191"
+        data-track-index="11"
+        data-volume="0.16"
+        src="assets/sfx/interface/drop_002.ogg"
+      ></audio>
+      <audio
+        id="sfx-card-3"
+        class="clip"
+        data-start="16.055"
+        data-duration="0.191"
+        data-track-index="11"
+        data-volume="0.16"
+        src="assets/sfx/interface/drop_003.ogg"
+      ></audio>
+      <audio
+        id="sfx-card-4"
+        class="clip"
+        data-start="20.049"
+        data-duration="0.109"
+        data-track-index="11"
+        data-volume="0.16"
+        src="assets/sfx/interface/drop_001.ogg"
+      ></audio>
+      <audio
+        id="sfx-card-5"
+        class="clip"
+        data-start="24.054"
+        data-duration="0.191"
+        data-track-index="11"
+        data-volume="0.16"
+        src="assets/sfx/interface/drop_002.ogg"
+      ></audio>
+      <audio
+        id="sfx-outro"
+        class="clip"
+        data-start="28.048"
+        data-duration="1.48"
+        data-track-index="11"
+        data-volume="0.2"
+        src="assets/sfx/impact/impactBell_heavy_000.ogg"
+      ></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

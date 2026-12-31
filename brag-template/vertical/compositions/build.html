@@ -1,0 +1,141 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #ffffff;
+      font-family: "Oswald", sans-serif;
+      overflow: hidden;
+    }
+
+    /* the side profile is the photograph that shows the 9.7 mm the copy gives */
+    #s6-photo {
+      position: absolute;
+      left: 309px;
+      top: 300px;
+      height: 430px;
+      width: auto;
+      opacity: 0;
+    }
+
+    #s6-eyebrow {
+      position: absolute;
+      left: 120px;
+      top: 790px;
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 500;
+      font-size: 30px;
+      letter-spacing: 0.3em;
+      color: #6b7480;
+      opacity: 0;
+    }
+    #s6-title {
+      position: absolute;
+      left: 120px;
+      top: 846px;
+      width: 660px;
+      font-weight: 600;
+      font-size: 128px;
+      line-height: 1.02;
+      color: #0e1116;
+      opacity: 0;
+    }
+    #s6-accent {
+      position: absolute;
+      left: 120px;
+      top: 1010px;
+      width: 160px;
+      height: 6px;
+      background: #0b5fd0;
+    }
+    #s6-body {
+      position: absolute;
+      left: 120px;
+      top: 1054px;
+      width: 660px;
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 400;
+      font-size: 32px;
+      line-height: 1.45;
+      color: #2a3038;
+      opacity: 0;
+    }
+    #s6-dims {
+      position: absolute;
+      left: 120px;
+      top: 1180px;
+      width: 660px;
+      font-weight: 500;
+      font-size: 46px;
+      line-height: 1.1;
+      color: #0e1116;
+      opacity: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="build"
+    data-composition-variables='[{"id": "eyebrow", "type": "string", "label": "Eyebrow", "default": "BUILD"}, {"id": "title", "type": "string", "label": "Card title", "default": "25 GRAMS"}, {"id": "body", "type": "string", "label": "Card body", "default": "Resin case, chrome plated. Translucent resin strap."}, {"id": "dims", "type": "string", "label": "Dimensions", "default": "39.4 × 36.3 × 9.7 mm"}, {"id": "photo", "type": "image", "label": "Photo", "default": "assets/img/pr2.png"}]' data-width="1080" data-height="1920">
+    <img data-var-src="photo" id="s6-photo" src="assets/img/pr2.png" alt="Casio A168XES-1BDF, side profile" />
+    <div id="s6-eyebrow" data-var-text="eyebrow">BUILD</div>
+    <div id="s6-title" data-var-text="title">25 GRAMS</div>
+    <div id="s6-accent"></div>
+    <div id="s6-body" data-var-text="body">Resin case, chrome plated. Translucent resin strap.</div>
+    <div id="s6-dims" data-var-text="dims">39.4 &#215; 36.3 &#215; 9.7 mm</div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo(
+        "#s6-photo",
+        { opacity: 0, x: 40 },
+        { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" },
+        0,
+      );
+      tl.fromTo(
+        "#s6-eyebrow",
+        { opacity: 0, filter: "blur(6px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.26, ease: "power4.out" },
+        0,
+      );
+      // 20.515s absolute (beat)
+      tl.fromTo(
+        "#s6-title",
+        { opacity: 0, filter: "blur(16px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.26, ease: "power4.out" },
+        0.499,
+      );
+      tl.fromTo(
+        "#s6-accent",
+        { scaleX: 0, transformOrigin: "left center" },
+        { scaleX: 1, duration: 0.45, ease: "power3.out" },
+        0.72,
+      );
+      // 21.014s absolute (beat)
+      tl.fromTo(
+        "#s6-body",
+        { opacity: 0, filter: "blur(8px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "power4.out" },
+        0.998,
+      );
+      // 22.012s absolute — strong cue
+      tl.fromTo(
+        "#s6-dims",
+        { opacity: 0, x: -24 },
+        { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" },
+        1.996,
+      );
+
+      // slides out left; the endurance card follows from the right
+      tl.fromTo(
+        "#root",
+        { opacity: 1, x: 0 },
+        { opacity: 0, x: -90, duration: 0.22, ease: "power2.in" },
+        3.78,
+      );
+
+      window.__timelines["build"] = tl;
+    })();
+  </script>
+</template>

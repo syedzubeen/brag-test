@@ -1,0 +1,159 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #ffffff;
+      font-family: "Oswald", sans-serif;
+      overflow: hidden;
+    }
+
+    #s7-photo {
+      position: absolute;
+      left: 244px;
+      top: 290px;
+      width: 520px;
+      height: auto;
+      opacity: 0;
+    }
+
+    #s7-eyebrow {
+      position: absolute;
+      left: 120px;
+      top: 750px;
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 500;
+      font-size: 30px;
+      letter-spacing: 0.3em;
+      color: #6b7480;
+      opacity: 0;
+    }
+    #s7-title {
+      position: absolute;
+      left: 120px;
+      top: 800px;
+      width: 660px;
+      font-weight: 600;
+      font-size: 72px;
+      line-height: 1.02;
+      color: #0e1116;
+      opacity: 0;
+    }
+    #s7-sub {
+      position: absolute;
+      left: 120px;
+      top: 965px;
+      width: 660px;
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 400;
+      font-size: 30px;
+      color: #2a3038;
+      opacity: 0;
+    }
+    .s7-row {
+      position: absolute;
+      left: 120px;
+      width: 660px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #dfe3e8;
+      opacity: 0;
+    }
+    .s7-key {
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 500;
+      font-size: 28px;
+      letter-spacing: 0.18em;
+      color: #6b7480;
+    }
+    .s7-val {
+      font-weight: 500;
+      font-size: 42px;
+      line-height: 1.1;
+      color: #0e1116;
+    }
+    #s7-r1 {
+      top: 1030px;
+    }
+    #s7-r2 {
+      top: 1098px;
+    }
+    #s7-r3 {
+      top: 1166px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="endurance"
+    data-composition-variables='[{"id": "eyebrow", "type": "string", "label": "Eyebrow", "default": "ENDURANCE"}, {"id": "title", "type": "string", "label": "Card title", "default": "APPROXIMATELY 7 YEARS"}, {"id": "sub", "type": "string", "label": "Card sub", "default": "on one CR2016 cell."}, {"id": "key1", "type": "string", "label": "Row 1 label", "default": "ACCURACY"}, {"id": "val1", "type": "string", "label": "Row 1 value", "default": "±30 s / month"}, {"id": "key3", "type": "string", "label": "Row 2 label", "default": "WATER"}, {"id": "val3", "type": "string", "label": "Row 2 value", "default": "Rain and handwashing"}, {"id": "key2", "type": "string", "label": "Row 3 label", "default": "WARRANTY"}, {"id": "val2", "type": "string", "label": "Row 3 value", "default": "Two years"}, {"id": "photo", "type": "image", "label": "Photo", "default": "assets/img/pr5.png"}]' data-width="1080" data-height="1920">
+    <img data-var-src="photo" id="s7-photo" src="assets/img/pr5.png" alt="Casio A168XES-1BDF, caseback and buckle" />
+    <div id="s7-eyebrow" data-var-text="eyebrow">ENDURANCE</div>
+    <div id="s7-title" data-var-text="title">APPROXIMATELY 7 YEARS</div>
+    <div id="s7-sub" data-var-text="sub">on one CR2016 cell.</div>
+    <div class="s7-row" id="s7-r1">
+      <span class="s7-key" id="s7-k1" data-var-text="key1">ACCURACY</span><span class="s7-val" id="s7-v1" data-var-text="val1">&#177;30 s / month</span>
+    </div>
+    <div class="s7-row" id="s7-r2">
+      <span class="s7-key" id="s7-k2" data-var-text="key2">WARRANTY</span><span class="s7-val" id="s7-v2" data-var-text="val2">Two years</span>
+    </div>
+    <div class="s7-row" id="s7-r3">
+      <span class="s7-key" id="s7-k3" data-var-text="key3">WATER</span><span class="s7-val" id="s7-v3" data-var-text="val3">Rain and handwashing</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      // slides in from the right, continuing the build card's exit
+      tl.fromTo(
+        "#root",
+        { x: 90, opacity: 0 },
+        { x: 0, opacity: 1, duration: 0.3, ease: "expo.out" },
+        0,
+      );
+
+      tl.fromTo(
+        "#s7-photo",
+        { opacity: 0, scale: 1.03, transformOrigin: "50% 50%" },
+        { opacity: 1, scale: 1, duration: 0.6, ease: "expo.out" },
+        0,
+      );
+      tl.fromTo(
+        "#s7-eyebrow",
+        { opacity: 0, filter: "blur(6px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.26, ease: "power4.out" },
+        0,
+      );
+      // 24.520s absolute (beat)
+      tl.fromTo(
+        "#s7-title",
+        { opacity: 0, filter: "blur(14px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.26, ease: "power4.out" },
+        0.499,
+      );
+      tl.fromTo(
+        "#s7-sub",
+        { opacity: 0, filter: "blur(8px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "power4.out" },
+        0.75,
+      );
+
+      // beat-grid: 25.519 / 26.018 / 26.517 absolute — three consecutive strong
+      // beats; every row stays on screen to the cut
+      const rows = ["#s7-r1", "#s7-r2", "#s7-r3"];
+      const at = [1.498, 1.997, 2.496];
+      for (let i = 0; i < rows.length; i++) {
+        tl.fromTo(
+          rows[i],
+          { opacity: 0, x: -24 },
+          { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" },
+          at[i],
+        );
+      }
+
+      window.__timelines["endurance"] = tl;
+    })();
+  </script>
+</template>
