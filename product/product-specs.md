@@ -1,208 +1,157 @@
+SEZNIK Mustang 4-in-1 Cordless Vacuum Cleaner & Blower — Product Details
+Listing snapshot: 2 January 2027 (user-supplied Amazon India listing)
+Amazon India: Search for SEZNIK Mustang
+Brand: SEZNIK
+1. Product overview
+The SEZNIK Mustang is a rechargeable handheld vacuum cleaner designed for everyday cleaning in cars and homes. It combines suction and blowing functions with accessories for inflation and vacuum sealing. Its compact cordless design is intended for cleaning car seats, sofas, keyboards, air vents and other difficult-to-reach areas.
+Attribute	Details
+Brand	SEZNIK
+Variant	Mustang
+Category	Cordless handheld vacuum cleaner
+Advertised functionality	4-in-1: vacuuming, blowing, inflation and vacuum sealing
+Power source	Rechargeable battery
+Motor type	Brushless DC (BLDC)
+Rated motor power	100 W
+Battery capacity	6000 mAh
+Filter type	Washable metal HEPA filter
+Warranty	1 year
+Brand origin	India, as described in the listing
+The exact ASIN, manufacturing country and model number are not included in the supplied listing text.
+2. Design and construction
+Attribute	Details
+Form factor	Handheld, cordless
+Dimensions (length × width × height)	24 × 7.5 × 21 cm
+Weight	800 g
+Finish	Metallic
+Variant / colour field	Mustang (actual colour not specified)
+Dust container capacity	200 ml (0.2 L)
+Dust container	Transparent, with one-touch release
+Filter	Washable metal HEPA filter
+Cleaning path width	10 cm
+Noise level	78 dB, as listed
+Controller type	Push button
+Control method	Touch, as listed
+Indoor/outdoor use	Both
+Portability	Yes
+The listing also specifies two wheels, but this is not confirmed by the descriptive text and may be a generic catalogue attribute. The metallic finish does not establish that the entire body is made of metal.
+3. Motor, suction and power levels
+Attribute	Details
+Motor	100 W brushless DC motor
+Adjustable suction levels	3
+Eco mode	6 kPa (6,000 Pa)
+Standard mode	12 kPa (12,000 Pa)
+Max mode	15 kPa (15,000 Pa), according to the detailed description
+Maximum suction in product title	Up to 18,000 Pa (18 kPa)
+Important specification discrepancy
+The Amazon product title advertises suction of up to 18,000 Pa, whereas the detailed feature description specifies a maximum of 15,000 Pa. The additional-details table also displays the invalid unit "15 Kilometres" for maximum suction and lists one speed despite the description specifying three.
 
-# Casio Vintage A168XES-1BDF (D306) — Product Details
-
-**Last checked:** 31 December 2026  
-**Amazon India:** [Product listing](https://www.amazon.in/dp/B0C8FY7C29)  
-**Manufacturer:** [Casio India official product page](https://www.casio.com/in/watches/casio/product.A168XES-1B/)
-
-## 1. Product overview
-
-The Casio A168XES-1BDF is a lightweight, retro digital wristwatch featuring a silver-tone case, black negative digital display and translucent resin strap. It belongs to Casio's Vintage A168 family, which dates to the late 1980s and received a Good Design Long Life Design Award in 2011.
-
-| Attribute | Details |
-|---|---|
-| Brand | Casio |
-| Collection | Vintage |
-| Model number | A168XES-1BDF |
-| Official model reference | A168XES-1B |
-| Indian product code | D306 |
-| Amazon ASIN | B0C8FY7C29 |
-| Category | Wristwatch |
-| Department | Unisex |
-| Generic name on Amazon | Dress watch |
-| Style | Retro / classic / casual |
-| Country of origin | Thailand |
-| First listed on Amazon | 19 July 2023 |
-| Net quantity | 1 watch |
-
-## 2. Design and construction
-
-| Attribute | Details |
-|---|---|
-| Case shape | Rectangular, square-style face |
-| Dial colour | Black |
-| Display | Digital, negative LCD |
-| Case finish | Silver-tone chrome plating |
-| Case and bezel material | Resin with chrome plating |
-| Display cover | Resin glass |
-| Strap material | Resin |
-| Strap colour | Transparent / translucent white |
-| Strap construction | Two-piece strap |
-| Clasp | Buckle |
-| Case dimensions (length × width × thickness) | 39.4 × 36.3 × 9.7 mm |
-| Case width | 36.3 mm |
-| Weight | 25 g |
-| Supported wrist circumference | 138–215 mm |
-| Amazon-listed overall item dimensions | 21.5 × 1 × 3.6 cm (not the case dimensions) |
-
-The chrome finish resembles metal, but the case itself is not solid stainless steel. The translucent band and compact case give it a different appearance from conventional metal-bracelet A168 models.
-
-## 3. Movement, battery and timekeeping
-
-| Attribute | Details |
-|---|---|
-| Movement | Quartz |
-| Power source | Replaceable battery |
-| Battery model | CR2016 |
-| Battery included | Yes (Amazon listing) |
-| Estimated battery life | Approximately 7 years |
-| Timekeeping accuracy | ±30 seconds per month |
-| Time format | 12-hour or 24-hour |
-| Displayed information | Hour, minute, second, AM/PM indication, date and weekday |
-| Calendar | Automatic calendar with February fixed at 28 days |
-| Backlight technology | Electroluminescent (EL) |
-| Backlight colour | Blue |
-
-Battery life is an estimate, not a guarantee. Frequent use of the illumination and alarm can shorten it. The calendar needs adjustment for leap years.
-
-## 4. Functional features
-
-- **Digital clock:** Displays time, weekday and date.
-- **Daily alarm:** Set an audible reminder for a chosen time.
-- **Hourly signal:** Optional sound at the start of each hour.
-- **Stopwatch:** Measures to 1/100 of a second.
-  - Maximum measurable interval: 59 minutes, 59.99 seconds.
-  - Modes: elapsed time, split time and first/second-place timing.
-- **Blue EL illumination:** Lights the entire LCD for viewing in darkness.
-- **12/24-hour switching:** Select the preferred time format.
-
-Casio's official model specification does not list a separate countdown timer, Bluetooth, smart notifications, GPS, fitness tracking or solar charging. Amazon labels the features as including a timer; a dedicated countdown timer is not verified.
-
-## 5. Water resistance — important discrepancy
-
-Casio officially specifies **Water Resistant** without a bar or metre depth rating for this model. Its general water-resistance guidance treats watches with this marking as suitable for routine splashes, rain and handwashing, but not swimming or water sports.
-
-Amazon lists **200 metres** of water resistance. This conflicts with the manufacturer's specification and should **not** be relied upon.
-
-| Activity | Suitability based on Casio guidance |
-|---|---|
-| Rain and routine splashes | Yes |
-| Handwashing | Yes |
-| Swimming | No |
-| Showering / bathing | Avoid |
-| Diving | No |
-
-Source: [Casio water-resistance guidance](https://www.casio.com/intl/support/watches/faq/article/00/05/15/61/).
-
-## 6. Amazon India listing snapshot
-
-| Attribute | Observed value |
-|---|---|
-| Listed price | ₹2,694 |
-| MRP | ₹2,695, inclusive of taxes |
-| Difference from MRP | ₹1 (approximately 0.04%) |
-| Availability | In stock |
-| Seller | VRP Telematics |
-| Fulfilled / shipped by | Amazon |
-| Delivery | Free delivery shown; date depends on location |
-| Payment | Pay on delivery shown |
-| Replacement policy | 10-day replacement shown; not a stated unrestricted refund policy |
-| EMI | From ₹95; no-cost EMI advertised |
-| Other sellers | 2 new offers from ₹2,694 |
-| Overall rating | 4.3 / 5 |
-| Ratings | 450 |
-| Recent purchase indicator | 500+ bought in the previous month |
-| Best Sellers Rank | #240 in Watches; #117 in Men's Wrist Watches |
-
-### Advertised offers
-
-- Amazon Pay ICICI credit-card cashback: up to ₹80.82.
-- Select credit-card EMI interest savings: up to ₹181.35.
-- Select debit/credit-card bank offers: up to ₹2,500, subject to eligibility and offer terms.
-- Optional 1-year Servify extended warranty: ₹159.
-- Optional 1-year Onsitego damage protection: ₹186.
-- Optional 2-year Servify extended warranty: ₹199.
-
-All prices, promotional offers, sellers, delivery estimates, stock and ratings are time-sensitive. Eligibility and final totals must be checked on Amazon.
-
-## 7. Historical price reference (third-party tracker)
-
-| Metric | Reported value |
-|---|---|
-| Historical average | ₹2,531 |
-| Highest recorded price | ₹2,695 |
-| Observed price on 2 August 2026 | ₹2,479 |
-| Observed price on 7 December 2025 | ₹2,426 |
-
-These figures are historical records reported by [PriceHistory](https://pricehistory.app/p/casio-unisex-vintage-a168xes-1bdf-black-digital-2feqObQ2), not guaranteed future offers. Its historical MRP field differs from Casio's current official MRP; this sheet uses Casio's ₹2,695 MRP.
-
-## 8. Warranty, packaging and manufacturer details
-
-| Attribute | Details |
-|---|---|
-| Official warranty period | 2 years |
-| Amazon warranty type | Limited |
-| Manufacturer / importer identified by Amazon | Casio India Co. Pvt. Ltd. |
-| Importer address | A-41, First Floor, MCIE, Mathura Road, New Delhi – 110044, India |
-| Package contents listed | Watch, included battery, Japanese instruction manual, additional foreign-language instruction booklet, plain universal box |
-
-The Amazon listing does not guarantee an English printed manual. Refer to Casio's official product page for the linked operation guide. Warranty coverage and any registration requirements should be verified with Casio and the seller; extended protection plans are separate optional purchases.
-
-## 9. Customer feedback
-
-### Amazon rating distribution
-
-| Rating | Share |
-|---|---:|
-| 5 stars | 65% |
-| 4 stars | 19% |
-| 3 stars | 6% |
-| 2 stars | 3% |
-| 1 star | 7% |
-
-### Common positive observations
-
-- Stylish vintage look and silver/black contrast.
-- Very light and comfortable for everyday wear.
-- Full-screen backlight is useful in low-light situations.
-- Compact fit suits some small and medium wrists.
-
-### Common concerns
-
-- Transparent strap may develop a yellow tint over time.
-- Negative LCD can be less readable at certain angles or in some lighting.
-- Some buyers find the case smaller than expected.
-- Opinions on price, reliability and long-term durability vary.
-
-These are summaries of customer-reported experiences and Amazon's review overview, not independently tested characteristics.
-
-## 10. Practical advantages and limitations
-
-| Advantages | Limitations |
-|---|---|
-| Lightweight at 25 g | Resin case rather than solid metal |
-| Compact design | May appear small on larger wrists |
-| Long estimated battery life | Battery eventually requires replacement |
-| EL illumination | Negative display may be harder to read in some conditions |
-| Useful basic watch functions | No officially specified countdown timer or smart features |
-| Translucent retro styling | Clear strap may discolor over time |
-| Everyday splash resistance | Not suitable for swimming or diving |
-| Two-year manufacturer warranty | Resin glass can be more susceptible to scratches than harder watch crystals |
-
-## 11. Care and maintenance
-
-- Clean gently with a soft cloth.
-- Avoid harsh cleaning chemicals and prolonged direct sunlight to help preserve the strap and finish.
-- Avoid operating buttons while exposed to water.
-- If the battery runs low or the strap needs replacement, consult an authorized Casio service centre.
-- Retain the purchase invoice and warranty information.
-
-## 12. Sources and verification notes
-
-1. [Amazon India — exact ASIN B0C8FY7C29](https://www.amazon.in/dp/B0C8FY7C29): selling price, availability, seller, review data, packaging, listing attributes and offers; directly inspected on 31 December 2026.
-2. [Casio India — A168XES-1B](https://www.casio.com/in/watches/casio/product.A168XES-1B/): authoritative technical specifications, official price, design history, country of origin and warranty.
-3. [Casio international water-resistance FAQ](https://www.casio.com/intl/support/watches/faq/article/00/05/15/61/): limitations of everyday water resistance.
-4. [AJIO — model D306](https://www.ajio.com/casio-men-d306-vintage-a168xes-1bdf-black-digital-dial-transparent-resin-strap/p/469538611001): corroborates model code, strap, dimensions and warranty.
-5. [PriceHistory — matching ASIN](https://pricehistory.app/p/casio-unisex-vintage-a168xes-1bdf-black-digital-2feqObQ2): historical prices only.
-
-**Verification policy:** Manufacturer specifications take precedence where Amazon's descriptive fields conflict with Casio. In particular, Amazon's 200 m rating and gold-model description are not treated as specifications for this silver-and-black variant. No unsupported depth rating, crystal type, or countdown timer is inferred from the retailer's generic fields.
+For product videos and promotional material, use the explicitly described 6/12/15 kPa modes and state that the advertised 18 kPa maximum is unverified. Do not present 18 kPa as independently established performance.
+4. Battery and charging
+Attribute	Details
+Battery type	Rechargeable lithium-ion
+Battery capacity	6000 mAh
+Charging interface	USB Type-C
+Advertised charging time	Approximately 2 hours
+Advertised maximum runtime	Up to 25 minutes in Eco / low mode
+Runtime at medium or high power	Not specified
+Cordless operation	Yes
+The quoted runtime and charging time are seller claims, not independently measured results. Actual figures may vary with the selected power mode, battery condition and charging equipment. The charger wattage, battery voltage and included charging accessories are not specified.
+5. Functional features and attachments
+- Vacuuming: Removes dust, crumbs and loose debris from suitable surfaces.
+- Blower: Dislodges dust from narrow gaps, keyboards, vents and other hard-to-reach spaces.
+- Inflation: Long and mini inflation nozzles are advertised for compatible inflatable items.
+- Vacuum sealing: Listed as a recommended use; compatible bags and sealing performance are not specified.
+- Three suction modes: Eco, Standard and Max allow adjustment based on the cleaning task.
+- Washable metal HEPA filter: Advertised to capture fine particles and allergens. No HEPA efficiency class or independent filtration certification is provided.
+- Transparent dustbin: Allows the collected debris to be viewed and emptied using the one-touch release.
+- Cordless handheld design: Supports portable cleaning without a power cable during use.
+Included accessories
+The listing advertises 11 attachments/accessories, including:
+- Long inflation nozzle.
+- Mini inflation nozzle.
+- Other cleaning nozzles.
+- Cleaning brushes.
+- Hose.
+- Carry bag.
+The complete individual inventory of all 11 items is not provided in the supplied text. Do not infer additional accessories.
+6. Recommended surfaces and use cases
+Surface or use	Listing-supported application
+Car seats and interiors	Dust and loose debris
+Sofa and upholstery corners	Small debris in seams and crevices
+Curtains	Surface dust
+Carpets	Localized cleaning
+Bare floors	Spot cleaning
+Keyboards	Dust removal, using suitable attachments
+Car air vents	Dust removal in narrow spaces
+Inflation	Compatible inflatable items
+Vacuum sealing	Compatible items, as advertised
+The listing describes broad surface compatibility, but does not state a wet-cleaning capability. It should not be represented as a wet/dry vacuum or a replacement for a full-size floor vacuum without further verification.
+7. Amazon India listing snapshot
+Attribute	Observed value
+Listed price	₹3,395
+MRP	₹5,999, inclusive of taxes
+Advertised discount	43%
+Savings against MRP	₹2,604 (approximately 43.4%)
+Overall rating	4.4 / 5
+Ratings	3,833
+Recent purchase indicator	5K+ bought in the past month
+Listing badge	Amazon's Choice
+Brand badge	Top Brand
+Fulfilment	Amazon Delivered
+Delivery	Free delivery; same-day delivery displayed for the supplied snapshot
+Payment	Pay on Delivery shown
+Return policy	10 days returnable, subject to Amazon's applicable terms
+Warranty	1 year
+No-cost EMI	₹1,132/month for 3 months with eligible Amazon Pay ICICI credit card
+Advertised offers
+- Amazon Pay ICICI Bank credit-card cashback: ₹170.
+- ICICI Bank credit-card instant discount: ₹5, with a displayed effective price of ₹3,390.
+- ICICI Bank credit-card EMI: ₹1,164 × 3 months; ₹5 discount displayed.
+- Amazon Business: up to 15% savings advertised for eligible business accounts.
+Offers are conditional and should not be assumed to stack. Prices, delivery dates, ratings, sales indicators, badges and promotions can change. The personalised Amazon Business annual-savings estimate is not a product-specific discount and is therefore excluded from the price comparison.
+Historical price reference
+The supplied listing mentions a price-history feature but does not include historical prices. No historical low, average or highest price can be established from the provided information.
+8. Available variants
+Variant	Listed price	MRP	Advertised discount
+Mustang	₹3,395	₹5,999	43%
+Turbo	₹4,295	₹8,999	52%
+Mighty	₹8,997.99	₹14,999	40%
+All In One	₹10,997.99	₹16,999	35%
+These are the options shown in the supplied Amazon listing. The technical specifications in this document refer to the Mustang variant only. The capabilities of the other variants have not been verified.
+9. Warranty and after-sales support
+Attribute	Details
+Warranty period	12 months
+Warranty type	Offsite service
+Stated coverage	Manufacturing defects
+Service arrangement	Free doorstep pickup and drop-off across India, as advertised
+Support channel	WhatsApp
+Advertised availability	24/7 customer support
+Additional assistance	Lifetime support, as advertised
+Lifetime assistance does not mean lifetime warranty or free repairs after the 12-month warranty period. Warranty exclusions, contact information, registration requirements and exact service terms are not provided in the supplied text.
+10. Customer feedback
+Attribute	Details
+Average rating	4.4 / 5
+Number of ratings	3,833
+Purchase popularity	5K+ bought in the previous month
+Individual customer reviews, star-rating distribution and Amazon's customer-review summary were not supplied. Common praise, complaints and reliability claims cannot be established from the aggregate rating alone.
+11. Practical advantages and limitations
+Advantages	Limitations
+Cordless handheld design	Requires recharging
+Three adjustable suction levels	Maximum suction claims conflict
+Combined vacuum and blower functionality	High-power runtime not specified
+Compact size for cars and tight spaces	200 ml dustbin may need frequent emptying during larger jobs
+USB Type-C charging	Charging adapter specifications not stated
+Washable metal HEPA filter	Filtration efficiency class not specified
+Multiple attachments for different tasks	Complete accessory inventory not supplied
+One-year warranty with advertised doorstep service	Warranty covers manufacturing defects; other terms not supplied
+12. Care and maintenance
+- Empty the dust container regularly.
+- Follow the manufacturer's instructions for filter washing and ensure the washable filter is fully dry before reinstalling it.
+- Do not wash the motor housing or battery assembly.
+- Switch the unit off before removing or changing accessories.
+- Avoid collecting liquids, hot debris or other materials not explicitly supported by the manufacturer.
+- Follow the manufacturer's charging instructions and retain the purchase invoice for warranty claims.
+13. Sources and verification notes
+1. User-supplied Amazon India listing text for the SEZNIK Mustang, supplied on 2 January 2027: price, specifications, feature claims, rating, purchase indicator, offers and policies.
+2. Amazon India product search link above is provided for navigation; the exact ASIN is not established by the supplied text.
+Verification policy: This document organizes the supplied listing rather than independently verifying the product. The 18 kPa headline rating conflicts with the 15 kPa detailed specification; the three described power modes take precedence over the contradictory single-speed catalogue field for descriptive purposes. No unsupported performance figures, customer-review themes or historical prices have been added.
