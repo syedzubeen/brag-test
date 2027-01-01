@@ -43,21 +43,26 @@ Expect roughly 60k-100k tokens for a product that fits the template.
   including any of it.
 - Never put a real person's name, email or any personal data on screen.
 
-## The one thing that is not a values swap
+## The scenes that needed a layout change
 
-Scenes 1, 3 and 4 draw an LCD watch dial in HTML, because the source photos were
-too small to crop into a full-frame display. For another watch this is a pure
-`product.json` edit. For any other kind of product those three scenes need their
-visual replaced with a product photo and the illumination and stopwatch cards
-repointed at real features. That is a layout change. Say so up front rather than
-shipping a watch dial for a pair of headphones.
+Scenes 1, 3 and 4 used to draw an LCD watch dial in HTML. They were rebuilt
+around product photographs when the template was pointed at a handheld vacuum, so
+all eight scenes are now photo-and-copy cards and swap cleanly for anything.
 
-Scenes 2, 5, 6, 7 and 8 are generic product cards and swap cleanly for anything.
+What still needs a decision per product: scene 3's chip row is a three-way spec,
+scene 4 counts up to one headline figure, and the photo boxes are sized to the
+current images' aspect ratios. The vertical cut stacks photo above copy, and
+`check` does not catch a photo overlapping text. See "Per-product judgement
+calls" in `brag-template/RECIPE.md`.
 
 ## Conventions
 
 - Photos must be cut out on pure white (`#FFFFFF`); the page background is white,
   so anything else shows as a visible block. `new-product.sh` warns about this.
+  The one exception is `photos.opener`, used by scene 1 only: that scene's ground
+  is near-black, so its image needs a transparent background instead. Flood-fill
+  the outer white rather than keying every white pixel, or specular highlights
+  punch through.
 - GSAP is vendored at `assets/vendor/gsap.min.js`; the CDN is blocked here.
 - Renders come out near -23 LUFS by design. Normalising to -16 LUFS is a delivery
   step in the recipe, not a mix fix.

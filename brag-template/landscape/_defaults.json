@@ -1,13 +1,7 @@
 {
   "s1": {
-    "brand": "CASIO",
-    "wr": "WR",
-    "strip": "ALARM CHRONOGRAPH",
-    "time": "10:58",
-    "secs": "50",
-    "illum": "— ILLUMINATOR —",
-    "water": "WATER RESIST",
-    "sub": "CASIO VINTAGE · D306"
+    "photo": "assets/img/pr6.png",
+    "sub": "SEZNIK MUSTANG"
   },
   "s2": {
     "eyebrow": "CASIO VINTAGE",
@@ -16,27 +10,24 @@
     "photo": "assets/img/pr1.png"
   },
   "s3": {
-    "brand": "CASIO",
-    "wr": "WR",
-    "strip": "ALARM CHRONOGRAPH",
-    "time": "10:58",
-    "secs": "50",
-    "illum": "— ILLUMINATOR —",
-    "water": "WATER RESIST",
-    "eyebrow": "ILLUMINATION",
-    "title": "BLUE EL BACKLIGHT",
-    "body": "Lights the entire LCD for viewing in darkness."
+    "photo": "assets/img/pr4.png",
+    "eyebrow": "SUCTION",
+    "title": "THREE MODES",
+    "body": "Push-button control.",
+    "mode1k": "ECO",
+    "mode1v": "6 kPa",
+    "mode2k": "STANDARD",
+    "mode2v": "12 kPa",
+    "mode3k": "MAX",
+    "mode3v": "15 kPa"
   },
   "s4": {
-    "brand": "CASIO",
-    "wr": "WR",
-    "strip": "ALARM CHRONOGRAPH",
-    "illum": "— ILLUMINATOR —",
-    "water": "WATER RESIST",
-    "eyebrow": "TIMING",
-    "title": "STOPWATCH",
-    "body": "To 1/100 of a second, up to 59:59.99.",
-    "body2": "Elapsed, split, first and second place."
+    "photo": "assets/img/pr4.png",
+    "eyebrow": "MAX MODE",
+    "target": "15000",
+    "unit": "Pa",
+    "body": "100 W brushless motor.",
+    "body2": "Washable metal HEPA filter."
   },
   "s5": {
     "eyebrow": "FUNCTIONS",

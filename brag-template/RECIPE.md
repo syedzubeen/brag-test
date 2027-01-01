@@ -108,20 +108,33 @@ npx hyperframes beats .
 
 ## What the fields drive
 
-- `dial.*` is the drawn watch face, shared by scenes 1, 3 and 4. One edit changes
-  all three.
+- `photos.opener` is scene 1's photograph, on the dark ground. It is the one
+  image that must be cut out to transparency rather than to white; see
+  Conventions in the root `CLAUDE.md`.
+- `photos.feature` is shared by scenes 3 and 4, framed at identical geometry so
+  it holds still across the cut between them.
 - `photos.hero` appears twice (the reveal and the closing lockup).
-- `stopwatch` scene 4 counts real hundredths; its digits are animated, not a
-  variable.
-- The scene-1 indicators (`PM`, `SU`, `30`) are decorative and stay hardcoded.
+- `suction.mode1k` / `mode1v` through `mode3k` / `mode3v` are the three chips
+  that land one by one as scene 3's payoff.
+- `power.target` is the figure scene 4 counts up to and `power.unit` the suffix
+  beside it. The digits are animated from `target`, so it is a number in
+  `product.json`, not typed text.
 
-## If the product is not a watch
+## Per-product judgement calls
 
-Scenes 1, 3 and 4 draw an LCD watch dial in HTML. For anything else, those three
-need their visual replaced with a product photo and the illumination and stopwatch
-cards repointed at real features. That is a layout edit, not a values edit, and it
-is the one part of this template that does not swap for free. Scenes 2, 5, 6, 7
-and 8 are generic product cards and swap as normal.
+Scenes 1, 3 and 4 once drew an LCD watch dial. They no longer do: they were
+rebuilt around product photographs for the SEZNIK Mustang, so all eight scenes
+are now photo-and-copy cards, and a new product is a `product.json` edit plus new
+images. Three things still need a decision per product:
+
+- Scene 3's chips are a three-way spec (here, the three suction modes). A product
+  with no natural triple needs that row repointed or dropped.
+- Scene 4 counts up to one headline number. A product with no single figure worth
+  counting needs the same.
+- The per-scene photo geometry is tuned to the current photographs' aspect
+  ratios. The vertical cut is the one that bites, because the photo sits directly
+  above the copy: a taller or wider image runs into it, and `check` does not
+  catch a photo overlapping text. Recompute the boxes when the shapes change.
 
 ## Keeping it cheap
 

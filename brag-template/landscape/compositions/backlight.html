@@ -8,137 +8,48 @@
       overflow: hidden;
     }
 
-    /* ---- the watch's negative LCD, drawn at full resolution ----
-       The five source photographs are 411-679px wide, so the dial is rebuilt
-       here rather than upscaled. Everything on it is printed on the real watch:
-       CASIO / WR, the ALARM CHRONOGRAPH strip, the 10:58 50 readout with
-       PM SU 30, ILLUMINATOR, and WATER RESIST.                                */
-    #s1-dial {
-      position: absolute;
-      left: 460px;
-      top: 190px;
-      width: 1000px;
-      height: 660px;
-      border: 3px solid #39414a;
-      border-radius: 24px;
-      background: #0b0e11;
-      padding: 30px 40px 26px;
-    }
-    #s1-topline {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-    }
-    #s1-brand {
-      font-weight: 600;
-      font-size: 40px;
-      letter-spacing: 0.2em;
-      color: #c3cbd2;
-    }
-    #s1-wr {
-      font-weight: 600;
-      font-size: 30px;
-      letter-spacing: 0.12em;
-      color: #8d959d;
-    }
-    #s1-strip {
-      margin-top: 16px;
-      border: 2px solid #4a535c;
-      border-radius: 6px;
-      padding: 6px 0 8px;
-      text-align: center;
-      font-weight: 400;
-      font-size: 30px;
-      letter-spacing: 0.26em;
-      color: #b9c2c9;
-    }
-    #s1-lcd {
-      position: relative;
-      margin-top: 18px;
-      border-radius: 10px;
-      padding: 16px 28px 20px;
-      overflow: hidden;
-    }
-    #s1-lcdbg {
-      position: absolute;
-      inset: 0;
-      background: #0a0d0c;
-      border-radius: 10px;
-    }
-    /* the EL backlight: main bloom */
-    #s1-glow {
-      position: absolute;
-      inset: 0;
-      border-radius: 10px;
-      background: radial-gradient(
-        120% 150% at 50% 55%,
-        rgba(124, 196, 255, 0.5) 0%,
-        rgba(46, 155, 255, 0.34) 45%,
-        rgba(14, 60, 104, 0.1) 100%
-      );
-      opacity: 0;
-    }
-    /* the EL backlight: audio-reactive halo (its own layer, sharing no property
-       with the bloom above) */
+    /* ---- the product, lit out of the dark ----
+       The template drew a watch LCD here. This product is a cordless handheld
+       vacuum, so the scene shows the product itself: the photograph is cut out
+       to transparency so it can sit on the dark ground, and the lamp behind it
+       comes up on the same beat the watch's backlight used to.               */
     #s1-halo {
       position: absolute;
-      inset: -44px;
-      border-radius: 30px;
+      left: 460px;
+      top: 20px;
+      width: 1000px;
+      height: 940px;
+      border-radius: 50%;
       background: radial-gradient(
-        70% 90% at 50% 50%,
-        rgba(124, 196, 255, 0.55) 0%,
+        50% 50% at 50% 50%,
+        rgba(124, 196, 255, 0.5) 0%,
         rgba(46, 155, 255, 0) 70%
       );
+      filter: blur(30px);
       opacity: 0;
     }
-    #s1-readout {
-      position: relative;
-      font-family: "IBM Plex Mono", monospace;
+    #s1-glow {
+      position: absolute;
+      left: 560px;
+      top: 100px;
+      width: 800px;
+      height: 780px;
+      border-radius: 50%;
+      background: radial-gradient(
+        50% 50% at 50% 50%,
+        rgba(124, 196, 255, 0.42) 0%,
+        rgba(46, 155, 255, 0.2) 45%,
+        rgba(14, 60, 104, 0) 100%
+      );
+      filter: blur(18px);
+      opacity: 0;
     }
-    #s1-indicators {
-      display: flex;
-      justify-content: space-between;
-      font-weight: 500;
-      font-size: 32px;
-      letter-spacing: 0.1em;
-      color: #a8b4ae;
-    }
-    #s1-main {
-      display: flex;
-      align-items: baseline;
-      justify-content: center;
-      margin-top: 2px;
-    }
-    #s1-digits {
-      font-weight: 500;
-      font-size: 196px;
-      line-height: 1.05;
-      letter-spacing: -0.015em;
-      color: #c9d3cd;
-    }
-    #s1-secs {
-      font-weight: 500;
-      font-size: 104px;
-      line-height: 1;
-      margin-left: 22px;
-      letter-spacing: -0.01em;
-      color: #c9d3cd;
-    }
-    #s1-illum {
-      margin-top: 16px;
-      text-align: center;
-      font-weight: 400;
-      font-size: 27px;
-      letter-spacing: 0.34em;
-      color: #8e979e;
-    }
-    #s1-water {
-      margin-top: 10px;
-      text-align: center;
-      font-weight: 600;
-      font-size: 38px;
-      letter-spacing: 0.22em;
-      color: #d5dbe0;
+    #s1-photo {
+      position: absolute;
+      left: 666px;
+      top: 180px;
+      height: 620px;
+      width: auto;
     }
 
     #s1-sub {
@@ -151,11 +62,11 @@
       font-weight: 400;
       font-size: 32px;
       letter-spacing: 0.3em;
-      color: #7e8a94;
+      color: #9aa6b0;
       opacity: 0;
     }
 
-    /* the backlight flares to the page on the track's first beat */
+    /* the lamp flares to the page on the track's first beat */
     #s1-flood {
       position: absolute;
       inset: 0;
@@ -166,34 +77,12 @@
   </style>
 
   <div id="root" data-composition-id="backlight"
-    data-composition-variables='[{"id": "brand", "type": "string", "label": "Dial brand", "default": "CASIO"}, {"id": "wr", "type": "string", "label": "Dial WR mark", "default": "WR"}, {"id": "strip", "type": "string", "label": "Dial strip", "default": "ALARM CHRONOGRAPH"}, {"id": "time", "type": "string", "label": "Dial time", "default": "10:58"}, {"id": "secs", "type": "string", "label": "Dial seconds", "default": "50"}, {"id": "illum", "type": "string", "label": "Dial illuminator", "default": "— ILLUMINATOR —"}, {"id": "water", "type": "string", "label": "Dial water line", "default": "WATER RESIST"}, {"id": "sub", "type": "string", "label": "Sub line", "default": "CASIO VINTAGE · D306"}]' data-width="1920" data-height="1080">
-    <div id="s1-dial">
-      <div id="s1-topline">
-        <div id="s1-brand" data-var-text="brand">CASIO</div>
-        <div id="s1-wr" data-layout-ignore data-var-text="wr">WR</div>
-      </div>
-      <div id="s1-strip" data-layout-ignore data-var-text="strip">ALARM CHRONOGRAPH</div>
-      <div id="s1-lcd">
-        <div id="s1-lcdbg"></div>
-        <div id="s1-halo"></div>
-        <div id="s1-glow"></div>
-        <div id="s1-readout">
-          <div id="s1-indicators" data-layout-ignore>
-            <span>PM</span>
-            <span>SU</span>
-            <span>30</span>
-          </div>
-          <div id="s1-main">
-            <span id="s1-digits" data-var-text="time">10:58</span>
-            <span id="s1-secs" data-var-text="secs">50</span>
-          </div>
-        </div>
-      </div>
-      <div id="s1-illum" data-layout-ignore data-var-text="illum">&#8212; ILLUMINATOR &#8212;</div>
-      <div id="s1-water" data-var-text="water">WATER RESIST</div>
-    </div>
+    data-composition-variables='[{"id": "photo", "type": "image", "label": "Opening photo", "default": "assets/img/pr6.png"}, {"id": "sub", "type": "string", "label": "Sub line", "default": "SEZNIK MUSTANG"}]' data-width="1920" data-height="1080">
+    <div id="s1-halo" data-layout-ignore></div>
+    <div id="s1-glow" data-layout-ignore></div>
+    <img data-var-src="photo" id="s1-photo" src="assets/img/pr6.png" alt="SEZNIK Mustang cordless handheld vacuum with the long inflation nozzle fitted" />
 
-    <div id="s1-sub" data-var-text="sub">CASIO VINTAGE &#183; D306</div>
+    <div id="s1-sub" data-var-text="sub">SEZNIK MUSTANG</div>
 
     <div id="s1-flood" data-layout-allow-occlusion data-layout-ignore></div>
   </div>
@@ -202,40 +91,21 @@
     (function () {
       const tl = gsap.timeline({ paused: true });
 
-      // The unlit dial is on screen from frame 0 — it is the film's thumbnail
-      // and its hook. The first thing that moves is the backlight.
+      // The product sits almost unlit from frame 0: it is the film's hook.
+      // The first thing that moves is the light coming up on it.
 
-      // 1.0s — the EL backlight switches on, inside the track's own intro.
-      // The panel lights blue and the readout brightens; contrast only rises.
+      // 1.0s: the lamp switches on, inside the track's own intro.
+      tl.fromTo(
+        "#s1-photo",
+        { filter: "brightness(0.24)" },
+        { filter: "brightness(1)", duration: 0.5, ease: "expo.out" },
+        1.0,
+      );
       tl.fromTo("#s1-glow", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "expo.out" }, 1.0);
-      tl.fromTo(
-        "#s1-lcdbg",
-        { backgroundColor: "#0A0D0C" },
-        { backgroundColor: "#0F2E4A", duration: 0.5, ease: "expo.out" },
-        1.0,
-      );
-      tl.fromTo(
-        "#s1-digits",
-        { color: "#C9D3CD" },
-        { color: "#DCEEFF", duration: 0.5, ease: "expo.out" },
-        1.0,
-      );
-      tl.fromTo(
-        "#s1-secs",
-        { color: "#C9D3CD" },
-        { color: "#DCEEFF", duration: 0.5, ease: "expo.out" },
-        1.0,
-      );
-      tl.fromTo(
-        "#s1-indicators",
-        { color: "#A8B4AE" },
-        { color: "#D2E6F5", duration: 0.5, ease: "expo.out" },
-        1.0,
-      );
 
-      // audio-reactive: the halo around the lit panel breathes with the music's
+      // audio-reactive: the halo behind the product breathes with the music's
       // bass energy, sampled at build time from the extracted per-frame data
-      // (assets/data/audio-data.json, 30fps, 8 bands) — no playback callbacks.
+      // (30fps, 8 bands), with no playback callbacks.
       // [time, bass, rms] every 2 frames across this scene.
       const AUDIO = [
         [0.0,0.34,0.479],[0.067,0.58,0.433],[0.133,0.542,0.406],[0.2,0.518,0.382],
@@ -256,7 +126,7 @@
         [4.0,0.379,0.54],
       ];
       const haloAt = function (row) {
-        if (row[0] < 1.0) return 0; // dark until the backlight is on
+        if (row[0] < 1.0) return 0; // dark until the lamp is on
         const v = row[1] * 0.38 + row[2] * 0.05;
         return Math.round(Math.min(0.22, v) * 1000) / 1000;
       };
@@ -278,7 +148,7 @@
         2.0,
       );
 
-      // 3.019s — the track's first beat. The backlight flares to the page.
+      // 3.019s: the track's first beat. The lamp flares to the page.
       // beat-locked: 3.019s
       tl.fromTo(
         "#s1-flood",

@@ -14,14 +14,14 @@ const here = dirname(fileURLToPath(import.meta.url));
 const productPath = join(here, process.argv[2] ?? "product.json");
 const product = JSON.parse(readFileSync(productPath, "utf8"));
 
-// Which parts of product.json feed which scene. Scenes sharing the dial all
-// read the same `dial` block, so one edit updates every screen it appears on.
+// Which parts of product.json feed which scene. Scenes 3 and 4 share one
+// photograph, so it holds still across the cut between them.
 const SOURCES = {
-  backlight:    ["dial", "opening"],
+  backlight:    ["opening", { photo: "opener" }],
   reveal:       ["reveal", { photo: "hero" }],
-  illumination: ["dial", "illumination"],
-  stopwatch:    ["dial", "stopwatch"],
-  functions:    ["functions", { photo: "wrist" }],
+  illumination: ["suction", { photo: "feature" }],
+  stopwatch:    ["power", { photo: "feature" }],
+  functions:    ["functions", { photo: "inuse" }],
   build:        ["build", { photo: "profile" }],
   endurance:    ["endurance", { photo: "back" }],
   lockup:       ["lockup", { photo: "hero" }],

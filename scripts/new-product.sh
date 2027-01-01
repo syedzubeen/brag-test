@@ -53,5 +53,5 @@ done
 
 echo
 echo "Copied into: ${DESTS[*]}"
-echo "Next: set the four photo roles in brag-template/product.json (hero, profile, wrist, back),"
+echo "Next: set the photo roles in brag-template/product.json (hero, opener, feature, inuse, profile, back),"
 echo "      write the copy, then: cd brag-template && node apply-product.mjs"
